@@ -1,0 +1,20 @@
+# Entornos virtuales y cache de Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.vscode/
+
+# Dataset original y archivos pesados generados al correr los scripts
+ESA-Mission1/
+datos_procesados/
+modelos/
+*.zip
+*.pkl
+*.npy
+*.npz
+*.pt
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
